@@ -27,10 +27,18 @@
   <img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="Databases" />
 </p>
 
+#### 🔧 Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" alt="Tools" />
 </p>
 
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Tunfisha0109&theme=tokyonight" alt="GitHub Streak Stats" />
+</p>
 
 ---
 
@@ -46,3 +54,6 @@
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
+
+---
+<b>Thanks for visiting my profile!💙</b>
