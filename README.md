@@ -14,7 +14,7 @@
 
 #### 💻 Programming Languages
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,java,py,js" alt="Programming Languages" />
+  <img src="https://skillicons.dev/icons?i=c,java,py,js" alt="Programming Languages" />
 </p>
 
 #### 🌐 Web Development
@@ -29,7 +29,7 @@
 
 #### 🔧 Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=github,vscode,visualstudio" alt="Tools" />
 </p>
 
 ---
