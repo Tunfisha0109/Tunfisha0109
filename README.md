@@ -56,4 +56,4 @@
 </p>
 
 ---
-<b>Thanks for visiting my profile!💙</b>
+<p><b>Thanks for visiting my profile!💙</b></p>
