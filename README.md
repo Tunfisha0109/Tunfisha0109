@@ -31,7 +31,9 @@
 ---
 
 ### 📊 GitHub Stats
-
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Tunfisha0109&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+</p>
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tunfisha0109&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
@@ -40,9 +42,6 @@
 
 ### 🤝 Connect With Me
 <p align="left">
-  <a href="https://github.com/Tunfisha0109" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
   <a href="https://linkedin.com/in/Tunfisha Badi" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
