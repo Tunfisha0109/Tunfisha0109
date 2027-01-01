@@ -1,5 +1,4 @@
 <h1 align="center">Hello 👋, I'm Tunfisha Badi</h1>
-<h3 align="center">Computer Science Student</h3>
 
 ---
 
