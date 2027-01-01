@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm T.S.Badi</h1>
+<h1 align="center">Hello 👋, I'm Tunfisha Badi</h1>
 <h3 align="center">Computer Science Student</h3>
 
 ---
@@ -56,4 +56,4 @@
 </p>
 
 ---
-<p><b>Thanks for visiting my profile!💙</b></p>
+<h2>Thanks for visiting my profile!💙</h2>
