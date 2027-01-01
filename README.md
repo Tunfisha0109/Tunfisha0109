@@ -30,21 +30,13 @@
 
 ---
 
-### 🚀 Featured Projects
-- **🎬 Movie Catalog Web App** — Multi-page React Router app with dynamic detail routes, TMDB API integration, and fallback mock data.
-- **📚 Open Library Book Search** — React application fetching and displaying live book data using the `fetch` API and `.then()` promise chains.
-- **🧮 Inline-Styled Calculator & CRUD Table** — Standalone React components built cleanly without external CSS frameworks.
-- **⚙️ DSA in C** — Implementations of recursive binary search, quicksort, in-place array rotation, and graph traversals (BFS & DFS).
-
----
-
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Tunfisha_Badi&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Tunfisha0109&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tunfisha_Badi&layout=compact&theme=tokyonight" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tunfisha0109&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
 
 ---
